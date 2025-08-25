@@ -1,0 +1,27 @@
+[gd_scene load_steps=4 format=3 uid="uid://o3m48q6lqv3s"]
+
+[ext_resource type="Shader" uid="uid://dide6to2q7t2w" path="res://flag.gdshader" id="1_ig7tw"]
+[ext_resource type="Texture2D" uid="uid://jlywpusnq67d" path="res://star-crescent.png" id="2_0xm2m"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_0xm2m"]
+shader = ExtResource("1_ig7tw")
+shader_parameter/symbol_texture = ExtResource("2_0xm2m")
+shader_parameter/symbol_position = Vector2(-8.5, -4.5)
+shader_parameter/symbol_scale = 10.0
+shader_parameter/frequency = 0.2
+shader_parameter/strength = 0.05
+shader_parameter/wind = 20.0
+shader_parameter/position = Vector2(0, 0)
+shader_parameter/size = Vector2(80, 53)
+shader_parameter/color = Color(0, 0.251, 0.102, 1)
+shader_parameter/rotation = 0.0
+
+[node name="Node2D" type="CanvasLayer"]
+
+[node name="Flag" type="ColorRect" parent="."]
+material = SubResource("ShaderMaterial_0xm2m")
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
